@@ -1,0 +1,68 @@
+{
+  "request": {
+    "candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "ballots": [
+      {
+        "ranks": [
+          "A"
+        ],
+        "count": 4
+      },
+      {
+        "ranks": [
+          "B"
+        ],
+        "count": 3
+      },
+      {
+        "ranks": [
+          "C",
+          "B"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  "result": {
+    "status": "winner",
+    "winner": "B",
+    "rounds": [
+      {
+        "counts": [
+          {
+            "candidate": "A",
+            "votes": 4
+          },
+          {
+            "candidate": "B",
+            "votes": 3
+          },
+          {
+            "candidate": "C",
+            "votes": 2
+          }
+        ],
+        "exhausted": 0,
+        "eliminated": "C"
+      },
+      {
+        "counts": [
+          {
+            "candidate": "A",
+            "votes": 4
+          },
+          {
+            "candidate": "B",
+            "votes": 5
+          }
+        ],
+        "exhausted": 0,
+        "eliminated": null
+      }
+    ]
+  }
+}
